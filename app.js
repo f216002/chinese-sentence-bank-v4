@@ -2704,8 +2704,8 @@ const V4_SONGS = [
   {
     id: 'wodejia',
     title: '我的家',
-    videoType: 'youtube',
-    youtubeId: 'A9Y9Lqq9Fag',
+    videoType: 'storage',
+    videoPath: 'songs/我的家.mp4',
     lines: [
       { zh: '我家門前有小河，後面有山坡；', py: 'wǒ jiā mén qián yǒu xiǎo hé, hòu miàn yǒu shān pō;' },
       { zh: '山坡上面野花多，野花紅似火。', py: 'shān pō shàng miàn yě huā duō, yě huā hóng sì huǒ.' },
