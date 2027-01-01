@@ -2640,6 +2640,22 @@ const COURSE_PACK_LESSONS = [101, 102, 103, 104, 105, 106, 107, 108, 109, 110, 1
    與課文句子卡功能完全相同（發音、錄音、語言切換皆可用）。 */
 const V4_SONGS = [
   {
+    id: 'pengyou',
+    title: '朋友',
+    videoType: 'youtube',
+    youtubeId: '5Vxf_aR3Mz0',
+    lines: [
+      { zh: '這些年 一個人 風也過 雨也走', py: 'zhè xiē nián yí ge rén fēng yě guò yǔ yě zǒu' },
+      { zh: '有過淚 有過錯 還記得堅持什麼', py: 'yǒu guò lèi yǒu guò cuò hái jì de jiān chí shén me' },
+      { zh: '真愛過 才會懂 會寂寞 會回首', py: 'zhēn ài guò cái huì dǒng huì jì mò huì huí shǒu' },
+      { zh: '終有夢 終有你 在心中', py: 'zhōng yǒu mèng zhōng yǒu nǐ zài xīn zhōng' },
+      { zh: '朋友 一生一起走 那些日子 不再有', py: 'péng yǒu yì shēng yì qǐ zǒu nà xiē rì zi bú zài yǒu' },
+      { zh: '一句話 一輩子 一生情 一杯酒', py: 'yí jù huà yí bèi zi yì shēng qíng yì bēi jiǔ' },
+      { zh: '朋友 不曾孤單過 一聲朋友 你會懂', py: 'péng yǒu bù céng gū dān guò yì shēng péng yǒu nǐ huì dǒng' },
+      { zh: '還有傷 還有痛 還要走 還有我', py: 'hái yǒu shāng hái yǒu tòng hái yào zǒu hái yǒu wǒ' },
+    ],
+  },
+  {
     id: 'youai',
     title: '有愛',
     videoType: 'youtube',
@@ -7779,7 +7795,7 @@ function loadDeferredI18n() {
   if (deferredI18nStarted) return;
   deferredI18nStarted = true;
   const jobs = [
-    { src: 'v4-songs-i18n.js?v=20261021-02', done: mergeSongsI18n },
+    { src: 'v4-songs-i18n.js?v=20270101-01', done: mergeSongsI18n },
     { src: 'v4-rituals-i18n.js?v=20260930-6', done: mergeRitualsI18n },
   ];
   let i = 0;
