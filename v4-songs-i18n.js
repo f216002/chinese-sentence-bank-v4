@@ -1,7 +1,7 @@
 /* V4 中文歌曲歌詞翻譯（AI 校對草稿，待老師審定）
    結構：V4_SONGS_I18N[songId][lineIdx][lang] = { s: 譯句, r: 羅馬拼音, e: 解說 }
    16 語全齊：hi/ta/th/km/vi/id/ne/bn/es/en/de/my/ko/ja/si/fa
-   舊 3 首（buyuge/lanhuacao/talang）原樣保留；新增 12 首（83 句）2026-09-29 */
+   舊 3 首（buyuge/lanhuacao/talang）原樣保留；新增 12 首（83 句）2026-09-29；朋友（pengyou）8 句 2027/01/01 新增，AI 草稿待審定 */
 const V4_SONGS_I18N = {
   mamahao: [
     {
@@ -18748,6 +18748,153 @@ const V4_SONGS_I18N = {
         r: "har harekati rā derakhshān-tarin kon,",
         e: "一舉一動＝每一個動作；最精彩＝做到最好、最出色。"
       }
+    }
+  ],
+  /* 朋友（pengyou）2027/01/01 新增，8 句 × 16 語，AI 草稿待老師審定 */
+  pengyou: [
+    {
+      hi: { s: "इन वर्षों में अकेला रहा, हवा भी झेली, बारिश भी झेली।", r: "In varṣon mein akelā rahā, havā bhī jhelī, bārish bhī jhelī.", e: "zhè-xiē-nián का मतलब 'इन वर्षों'; yí-ge-rén का मतलब 'अकेला'; fēng/yǔ का मतलब 'हवा/बारिश'।" },
+      ta: { s: "இந்த ஆண்டுகளில் தனியாக, காற்றையும் கடந்தேன், மழையையும் கடந்தேன்.", r: "Indha āṇṭukaḷil taṉiyāka, kāṟṟaiyum kaṭantēṉ, maḻaiyaiyum kaṭantēṉ.", e: "zhè-xiē-nián என்றால் 'இந்த ஆண்டுகளில்'; yí-ge-rén என்றால் 'தனியாக'; fēng/yǔ என்றால் 'காற்று/மழை'." },
+      th: { s: "หลายปีมานี้ อยู่คนเดียว ผ่านทั้งลม ผ่านทั้งฝน", r: "lǎai bpii maa-níi, yùu khon-diao, phàan tháng lom, phàan tháng fǒn", e: "zhè-xiē-nián แปลว่า 'หลายปีมานี้'; yí-ge-rén แปลว่า 'คนเดียว'; fēng/yǔ แปลว่า 'ลม/ฝน'" },
+      km: { s: "ឆ្នាំទាំងនេះតែម្នាក់ឯង ឆ្លងកាត់ខ្យល់ ឆ្លងកាត់ភ្លៀង", r: "chhnam teang-nih tae mneak-aeng, chhlang-kat khyal, chhlang-kat phlieng", e: "zhè-xiē-nián មានន័យថា 'ឆ្នាំទាំងនេះ'; yí-ge-rén មានន័យថា 'តែម្នាក់ឯង'; fēng/yǔ មានន័យថា 'ខ្យល់/ភ្លៀង'." },
+      vi: { s: "Những năm này một mình, qua cả gió, qua cả mưa.", r: "", e: "zhè-xiē-nián nghĩa là 'những năm này'; yí-ge-rén nghĩa là 'một mình'; fēng/yǔ nghĩa là 'gió/mưa'." },
+      id: { s: "Tahun-tahun ini sendiri, melewati angin, melewati hujan.", r: "", e: "zhè-xiē-nián artinya 'tahun-tahun ini'; yí-ge-rén artinya 'sendiri'; fēng/yǔ artinya 'angin/hujan'." },
+      ne: { s: "यी वर्षहरू एक्लै, हावा पनि पार गरेँ, वर्षा पनि पार गरेँ।", r: "Yī varṣaharū eklai, hāvā pani pār garẽ, varṣā pani pār garẽ.", e: "zhè-xiē-nián को अर्थ 'यी वर्षहरू'; yí-ge-rén को अर्थ 'एक्लै'; fēng/yǔ को अर्थ 'हावा/वर्षा'।" },
+      bn: { s: "এই বছরগুলো একা, বাতাসও পেরিয়েছি, বৃষ্টিও পেরিয়েছি।", r: "Ei bochorgulo eka, batasho periyechhi, brishtio periyechhi.", e: "zhè-xiē-nián মানে 'এই বছরগুলো'; yí-ge-rén মানে 'একা'; fēng/yǔ মানে 'বাতাস/বৃষ্টি'।" },
+      es: { s: "Estos años solo, pasé el viento, pasé la lluvia.", r: "", e: "zhè-xiē-nián significa 'estos años'; yí-ge-rén significa 'solo'; fēng/yǔ significa 'viento/lluvia'." },
+      en: { s: "All these years alone, through wind and through rain.", r: "", e: "zhè-xiē-nián means 'all these years'; yí-ge-rén means 'alone'; fēng/yǔ means 'wind/rain'." },
+      de: { s: "All diese Jahre allein, durch Wind und durch Regen.", r: "", e: "zhè-xiē-nián bedeutet 'all diese Jahre'; yí-ge-rén bedeutet 'allein'; fēng/yǔ bedeutet 'Wind/Regen'." },
+      my: { s: "ဒီနှစ်တွေမှာ တစ်ယောက်တည်း၊ လေကိုလည်း ကျော်ဖြတ်ခဲ့တယ်၊ မိုးကိုလည်း ကျော်ဖြတ်ခဲ့တယ်။", r: "Di hnit-twe hma ta-yauk-te, lay ko le kyaw-phat khe-te, moe ko le kyaw-phat khe-te.", e: "zhè-xiē-nián ဆိုတာ 'ဒီနှစ်တွေမှာ'; yí-ge-rén ဆိုတာ 'တစ်ယောက်တည်း'; fēng/yǔ ဆိုတာ 'လေ/မိုး' ဖြစ်သည်။" },
+      ko: { s: "이 세월 혼자서, 바람도 지나고 비도 지났네.", r: "I sewŏl honjaseo, baramdo jinago bido jinanne.", e: "zhè-xiē-nián은 '이 세월'; yí-ge-rén은 '혼자서'; fēng/yǔ는 '바람/비'라는 뜻입니다." },
+      ja: { s: "この年月、一人で、風も過ぎ、雨も過ぎた。", r: "Kono toshitsuki, hitori de, kaze mo sugi, ame mo sugita.", e: "zhè-xiē-nián は「この年月」；yí-ge-rén は「一人で」；fēng/yǔ は「風／雨」という意味です。" },
+      si: { s: "මේ අවුරුදු තනිවම, සුළඟත් පසු කළා, වැස්සත් පසු කළා.", r: "Mē avurudu tanivama, suḷaṅgat pasu kaḷā, væssat pasu kaḷā.", e: "zhè-xiē-nián යනු 'මේ අවුරුදු'; yí-ge-rén යනු 'තනිවම'; fēng/yǔ යනු 'සුළඟ/වැස්ස' යන්නයි." },
+      fa: { s: "این سال‌ها تنها بودم، از باد گذشتم، از باران گذشتم.", r: "In sâl-hâ tanhâ budam, az bâd gozashtam, az bârân gozashtam.", e: "zhè-xiē-nián یعنی «این سال‌ها»؛ yí-ge-rén یعنی «تنها»؛ fēng/yǔ یعنی «باد/باران»." }
+    },
+    {
+      hi: { s: "आँसू भी थे, गलतियाँ भी थीं, फिर भी याद है कि किस बात पर अड़ा रहा।", r: "Ānsū bhī the, galtiyān bhī thīn, phir bhī yād hai ki kis bāt par aṛā rahā.", e: "yǒu-guò-lèi का मतलब 'आँसू थे'; yǒu-guò-cuò का मतलब 'गलतियाँ थीं'; jiān-chí shén-me का मतलब 'किस बात पर अड़े रहना'।" },
+      ta: { s: "கண்ணீரும் இருந்தது, தவறுகளும் இருந்தன, எதில் உறுதியாக இருந்தேன் என்று இன்னும் நினைவிருக்கிறது.", r: "Kaṇṇīrum iruntatu, tavaṟukaḷum iruntaṉa, etil uṟutiyāka iruntēṉ eṉṟu iṉṉum niṉaivirukkiṟatu.", e: "yǒu-guò-lèi என்றால் 'கண்ணீர் இருந்தது'; yǒu-guò-cuò என்றால் 'தவறுகள் இருந்தன'; jiān-chí shén-me என்றால் 'எதில் உறுதியாக இருந்தேன்'." },
+      th: { s: "เคยมีน้ำตา เคยทำผิด ยังจำได้ว่ายึดมั่นในอะไร", r: "khoei mii náam-dtaa, khoei tham phìt, yang jam dâai wâa yʉ́t-mân nai à-rai", e: "yǒu-guò-lèi แปลว่า 'เคยมีน้ำตา'; yǒu-guò-cuò แปลว่า 'เคยทำผิด'; jiān-chí shén-me แปลว่า 'ยึดมั่นในอะไร'" },
+      km: { s: "ធ្លាប់មានទឹកភ្នែក ធ្លាប់ធ្វើខុស នៅចាំថាប្រកាន់ខ្ជាប់អ្វី", r: "thloap mean tuek-phnek, thloap thveu khos, nov cham tha prokan-khchap avei", e: "yǒu-guò-lèi មានន័យថា 'ធ្លាប់មានទឹកភ្នែក'; yǒu-guò-cuò មានន័យថា 'ធ្លាប់ធ្វើខុស'; jiān-chí shén-me មានន័យថា 'ប្រកាន់ខ្ជាប់អ្វី'." },
+      vi: { s: "Đã có nước mắt, đã có lỗi lầm, vẫn nhớ mình kiên trì vì điều gì.", r: "", e: "yǒu-guò-lèi nghĩa là 'đã có nước mắt'; yǒu-guò-cuò nghĩa là 'đã có lỗi lầm'; jiān-chí shén-me nghĩa là 'kiên trì vì điều gì'." },
+      id: { s: "Pernah ada air mata, pernah ada kesalahan, masih ingat apa yang kupertahankan.", r: "", e: "yǒu-guò-lèi artinya 'pernah ada air mata'; yǒu-guò-cuò artinya 'pernah ada kesalahan'; jiān-chí shén-me artinya 'apa yang dipertahankan'." },
+      ne: { s: "आँसु पनि थिए, गल्तीहरू पनि थिए, केमा अडिग थिएँ भन्ने अझै सम्झना छ।", r: "Ānsu pani thie, galtiharū pani thie, kemā aḍig thiẽ bhanne ajhai samjhanā chha.", e: "yǒu-guò-lèi को अर्थ 'आँसु थिए'; yǒu-guò-cuò को अर्थ 'गल्तीहरू थिए'; jiān-chí shén-me को अर्थ 'केमा अडिग थिएँ'।" },
+      bn: { s: "চোখের জলও ছিল, ভুলও ছিল, এখনও মনে আছে কিসে অটল ছিলাম।", r: "Chokher jolo chhilo, bhulo chhilo, ekhono mone achhe kise otol chhilam.", e: "yǒu-guò-lèi মানে 'চোখের জল ছিল'; yǒu-guò-cuò মানে 'ভুল ছিল'; jiān-chí shén-me মানে 'কিসে অটল ছিলাম'।" },
+      es: { s: "Hubo lágrimas, hubo errores, aún recuerdo a qué me aferré.", r: "", e: "yǒu-guò-lèi significa 'hubo lágrimas'; yǒu-guò-cuò significa 'hubo errores'; jiān-chí shén-me significa 'a qué me aferré'." },
+      en: { s: "There were tears, there were mistakes, I still remember what I held on to.", r: "", e: "yǒu-guò-lèi means 'there were tears'; yǒu-guò-cuò means 'there were mistakes'; jiān-chí shén-me means 'what I held on to'." },
+      de: { s: "Es gab Tränen, es gab Fehler, ich erinnere mich noch, woran ich festhielt.", r: "", e: "yǒu-guò-lèi bedeutet 'es gab Tränen'; yǒu-guò-cuò bedeutet 'es gab Fehler'; jiān-chí shén-me bedeutet 'woran ich festhielt'." },
+      my: { s: "မျက်ရည်လည်း ရှိခဲ့တယ်၊ အမှားလည်း ရှိခဲ့တယ်၊ ဘာကို စွဲမြဲခဲ့တယ်ဆိုတာ မှတ်မိသေးတယ်။", r: "Myet-yay le shi khe-te, a-hma le shi khe-te, ba ko swe-mye khe-te so-da hmat-mi thay-te.", e: "yǒu-guò-lèi ဆိုတာ 'မျက်ရည်ရှိခဲ့တယ်'; yǒu-guò-cuò ဆိုတာ 'အမှားရှိခဲ့တယ်'; jiān-chí shén-me ဆိုတာ 'ဘာကို စွဲမြဲခဲ့တယ်' ဖြစ်သည်။" },
+      ko: { s: "눈물도 있었고 실수도 있었지만, 무엇을 지켰는지 아직 기억해.", r: "Nunmuldo isseotgo silsudo isseotjiman, mueoseul jikyeonneunji ajik gieokhae.", e: "yǒu-guò-lèi는 '눈물도 있었다'; yǒu-guò-cuò는 '실수도 있었다'; jiān-chí shén-me는 '무엇을 지켰는지'라는 뜻입니다." },
+      ja: { s: "涙もあった、過ちもあった、それでも何を貫いたか覚えている。", r: "Namida mo atta, ayamachi mo atta, soredemo nani wo tsuranuita ka oboete iru.", e: "yǒu-guò-lèi は「涙もあった」；yǒu-guò-cuò は「過ちもあった」；jiān-chí shén-me は「何を貫いたか」という意味です。" },
+      si: { s: "කඳුළුත් තිබුණා, වැරදිත් තිබුණා, මොකක්ද අල්ලාගෙන සිටියේ කියා තවම මතකයි.", r: "Kaṇḍuḷut tibuṇā, værædit tibuṇā, mokakda allāgena siṭiyē kiyā tavama matakayi.", e: "yǒu-guò-lèi යනු 'කඳුළු තිබුණා'; yǒu-guò-cuò යනු 'වැරදි තිබුණා'; jiān-chí shén-me යනු 'මොකක්ද අල්ලාගෙන සිටියේ' යන්නයි." },
+      fa: { s: "اشک هم بود، خطا هم بود، هنوز یادم هست به چه چیزی پایبند ماندم.", r: "Ashk ham bud, khatâ ham bud, hanuz yâdam hast be che chizi pâiband mândam.", e: "yǒu-guò-lèi یعنی «اشک بود»؛ yǒu-guò-cuò یعنی «خطا بود»؛ jiān-chí shén-me یعنی «به چه چیزی پایبند ماندم»." }
+    },
+    {
+      hi: { s: "सच्चा प्रेम किया हो तभी समझ आता है; अकेलापन महसूस होता है, पीछे मुड़कर देखने का मन करता है।", r: "saccā prem kiyā ho tabhī samajh ātā hai; akelāpan mehsūs hotā hai, pīchhe muṛkar dekhne kā man kartā hai.", e: "zhēn-ài-guò का मतलब 'सच्चा प्रेम किया हो'; jì-mò का मतलब 'अकेलापन'; huí-shǒu का मतलब 'पीछे मुड़कर देखना'।" },
+      ta: { s: "உண்மையாகக் காதலித்தவருக்குத்தான் புரியும்; தனிமை உணர்வார், திரும்பிப் பார்ப்பார்.", r: "uṇmaiyākak kātalittavarukkuttāṉ puriyum; taṉimai uṇarvār, tirumpip pārppār.", e: "zhēn-ài-guò என்றால் 'உண்மையாகக் காதலித்திருப்பது'; jì-mò என்றால் 'தனிமை'; huí-shǒu என்றால் 'திரும்பிப் பார்ப்பது'." },
+      th: { s: "รักจริงมาแล้วเท่านั้นจึงจะเข้าใจ จะรู้สึกเหงา และจะหันกลับไปมอง", r: "rák jing maa láew thâo-nán jeung jà khâo-jai, jà rúu-sèuk ngǎo, láe jà hǎn klàp pai mong", e: "zhēn-ài-guò หมายถึง 'เคยรักอย่างแท้จริง'; jì-mò หมายถึง 'ความเหงา'; huí-shǒu หมายถึง 'หันกลับไปมอง'" },
+      km: { s: "ធ្លាប់ស្រឡាញ់ពិតប្រាកដ ទើបយល់; នឹងមានអារម្មណ៍ឯកោ នឹងងាកក្រោយមើល", r: "thloap sralanh pit brakat teup yol; neng mean arom ekao, neng ngak kraoy meul", e: "zhēn-ài-guò មានន័យថា 'ធ្លាប់ស្រឡាញ់ពិតប្រាកដ'; jì-mò មានន័យថា 'ភាពឯកោ'; huí-shǒu មានន័យថា 'ងាកក្រោយមើល'" },
+      vi: { s: "Đã từng yêu thật lòng mới hiểu được, sẽ thấy cô đơn, sẽ ngoái đầu nhìn lại.", r: "", e: "zhēn-ài-guò nghĩa là 'đã từng yêu thật lòng'; jì-mò nghĩa là 'cô đơn'; huí-shǒu nghĩa là 'ngoái đầu nhìn lại'." },
+      id: { s: "Hanya yang pernah mencintai dengan tulus yang akan mengerti; akan merasa sepi, akan menoleh ke belakang.", r: "", e: "zhēn-ài-guò artinya 'pernah mencintai dengan tulus'; jì-mò artinya 'kesepian'; huí-shǒu artinya 'menoleh ke belakang'." },
+      ne: { s: "साँचो माया गरेको भए मात्र बुझिन्छ; एक्लोपन महसुस हुन्छ, फर्केर हेर्न मन लाग्छ।", r: "sā̃cho māyā gareko bhae mātra bujhincha; eklopan mahasus huncha, pharkera herna man lāgcha.", e: "zhēn-ài-guò भनेको 'साँचो माया गरेको हुनु'; jì-mò भनेको 'एक्लोपन'; huí-shǒu भनेको 'फर्केर हेर्नु'।" },
+      bn: { s: "সত্যিকারের ভালোবেসে থাকলেই বোঝা যায়; একাকিত্ব অনুভব হয়, ফিরে তাকাতে ইচ্ছে করে।", r: "sottikārer bhālobese thāklei bojhā jāy; ekākitto onubhob hoy, phire tākāte icche kore.", e: "zhēn-ài-guò মানে 'সত্যিকারের ভালোবেসে থাকা'; jì-mò মানে 'একাকিত্ব'; huí-shǒu মানে 'ফিরে তাকানো'।" },
+      es: { s: "Solo quien ha amado de verdad lo entiende; sentirá soledad y mirará hacia atrás.", r: "", e: "zhēn-ài-guò significa 'haber amado de verdad'; jì-mò significa 'soledad'; huí-shǒu significa 'mirar hacia atrás'." },
+      en: { s: "Only if you have truly loved will you understand; you will feel lonely and look back.", r: "", e: "zhēn-ài-guò means 'to have truly loved'; jì-mò means 'loneliness'; huí-shǒu means 'to look back'." },
+      de: { s: "Nur wer wahrhaft geliebt hat, wird es verstehen; er wird Einsamkeit spüren und zurückblicken.", r: "", e: "zhēn-ài-guò bedeutet 'wahrhaft geliebt haben'; jì-mò bedeutet 'Einsamkeit'; huí-shǒu bedeutet 'zurückblicken'." },
+      my: { s: "အမှန်တကယ် ချစ်ခဲ့ဖူးမှ နားလည်မည်; အထီးကျန်မှုကို ခံစားရမည်၊ လှည့်ကြည့်မိမည်။", r: "a-hman-ta-ke chit-khe-phu hma na-le myi; a-hti-kyan-hmu ko khan-za ya myi, hle-kyi mi myi.", e: "zhēn-ài-guò ဆိုသည်မှာ 'အမှန်တကယ် ချစ်ခဲ့ဖူးခြင်း'; jì-mò ဆိုသည်မှာ 'အထီးကျန်မှု'; huí-shǒu ဆိုသည်မှာ 'လှည့်ကြည့်ခြင်း'။" },
+      ko: { s: "진심으로 사랑해 본 사람만이 알 수 있어요. 외로움을 느끼고, 뒤돌아보게 돼요.", r: "jinsimeuro saranghae bon sarammani al su isseoyo. oeroumeul neukkigo, dwidoraboge dwaeyo.", e: "zhēn-ài-guò는 '진심으로 사랑해 본 것'이라는 뜻이고, jì-mò는 '외로움', huí-shǒu는 '뒤돌아보다'라는 뜻이에요." },
+      ja: { s: "本当に愛したことがある人だけが分かる。寂しさを感じ、振り返るだろう。", r: "hontō ni aishita koto ga aru hito dake ga wakaru. sabishisa o kanji, furikaeru darō.", e: "zhēn-ài-guòは「本当に愛したことがある」、jì-mòは「寂しさ」、huí-shǒuは「振り返る」という意味です。" },
+      si: { s: "සැබවින්ම ආදරය කර ඇත්නම් පමණක් තේරේවි; තනිකම දැනේවි, ආපසු හැරී බලාවි.", r: "sæbavinma ādaraya kara ætnam pamaṇak tērēvi; tanikama dænēvi, āpasu hærī balāvi.", e: "zhēn-ài-guò යනු 'සැබවින්ම ආදරය කර තිබීම' යන්නයි; jì-mò යනු 'තනිකම' යන්නයි; huí-shǒu යනු 'ආපසු හැරී බැලීම' යන්නයි." },
+      fa: { s: "تنها کسی که واقعاً عاشق شده باشد می‌فهمد؛ احساس تنهایی خواهد کرد و به گذشته نگاه خواهد کرد.", r: "tanhā kasi ke vāqe'an āsheq shode bāshad mifahmad; ehsās-e tanhāyi khāhad kard va be gozashte negāh khāhad kard.", e: "zhēn-ài-guò یعنی «واقعاً عاشق شده بودن»؛ jì-mò یعنی «تنهایی»؛ huí-shǒu یعنی «به گذشته نگاه کردن»." }
+    },
+    {
+      hi: { s: "मन में हमेशा एक सपना है, हमेशा तुम हो।", r: "man meṃ hamesha ek sapnā hai, hamesha tum ho.", e: "zhōng-yǒu-mèng का मतलब 'हमेशा सपना होना'; zhōng-yǒu-nǐ का मतलब 'हमेशा तुम होना'; zài-xīn-zhōng का मतलब 'मन में'।" },
+      ta: { s: "மனதில் எப்போதும் ஒரு கனவு உண்டு, எப்போதும் நீ உண்டு.", r: "manatil eppōtum oru kaṉavu uṇṭu, eppōtum nī uṇṭu.", e: "zhōng-yǒu-mèng என்றால் 'எப்போதும் கனவு இருப்பது'; zhōng-yǒu-nǐ என்றால் 'எப்போதும் நீ இருப்பது'; zài-xīn-zhōng என்றால் 'மனதில்'." },
+      th: { s: "ในใจมีฝันเสมอ มีเธอเสมอ", r: "nai jai mii fǎn samǒe, mii thoe samǒe", e: "zhōng-yǒu-mèng หมายถึง 'มีฝันเสมอ'; zhōng-yǒu-nǐ หมายถึง 'มีเธอเสมอ'; zài-xīn-zhōng หมายถึง 'ในใจ'" },
+      km: { s: "ក្នុងចិត្តតែងតែមានក្ដីស្រមៃ តែងតែមានអ្នក", r: "knong chit taeng tae mean kdei sramai, taeng tae mean neak", e: "zhōng-yǒu-mèng មានន័យថា 'តែងតែមានក្ដីស្រមៃ'; zhōng-yǒu-nǐ មានន័យថា 'តែងតែមានអ្នក'; zài-xīn-zhōng មានន័យថា 'ក្នុងចិត្ត'" },
+      vi: { s: "Trong tim luôn có một giấc mơ, luôn có bạn.", r: "", e: "zhōng-yǒu-mèng nghĩa là 'luôn có giấc mơ'; zhōng-yǒu-nǐ nghĩa là 'luôn có bạn'; zài-xīn-zhōng nghĩa là 'trong tim'." },
+      id: { s: "Di dalam hati selalu ada mimpi, selalu ada kamu.", r: "", e: "zhōng-yǒu-mèng artinya 'selalu ada mimpi'; zhōng-yǒu-nǐ artinya 'selalu ada kamu'; zài-xīn-zhōng artinya 'di dalam hati'." },
+      ne: { s: "मनमा सधैं सपना छ, सधैं तिमी छौ।", r: "manmā sadhaiṃ sapanā cha, sadhaiṃ timī chau.", e: "zhōng-yǒu-mèng भनेको 'सधैं सपना हुनु'; zhōng-yǒu-nǐ भनेको 'सधैं तिमी हुनु'; zài-xīn-zhōng भनेको 'मनमा'।" },
+      bn: { s: "মনে সবসময় স্বপ্ন আছে, সবসময় তুমি আছো।", r: "mone sobsomoy shopno āche, sobsomoy tumi ācho.", e: "zhōng-yǒu-mèng মানে 'সবসময় স্বপ্ন থাকা'; zhōng-yǒu-nǐ মানে 'সবসময় তুমি থাকা'; zài-xīn-zhōng মানে 'মনে'।" },
+      es: { s: "En el corazón siempre hay un sueño, siempre estás tú.", r: "", e: "zhōng-yǒu-mèng significa 'siempre hay un sueño'; zhōng-yǒu-nǐ significa 'siempre estás tú'; zài-xīn-zhōng significa 'en el corazón'." },
+      en: { s: "In my heart there is always a dream, always you.", r: "", e: "zhōng-yǒu-mèng means 'there is always a dream'; zhōng-yǒu-nǐ means 'always you'; zài-xīn-zhōng means 'in the heart'." },
+      de: { s: "In meinem Herzen gibt es immer einen Traum, immer dich.", r: "", e: "zhōng-yǒu-mèng bedeutet 'es gibt immer einen Traum'; zhōng-yǒu-nǐ bedeutet 'immer dich'; zài-xīn-zhōng bedeutet 'im Herzen'." },
+      my: { s: "နှလုံးသားထဲမှာ အမြဲတမ်း အိပ်မက်ရှိသည်၊ အမြဲတမ်း မင်းရှိသည်။", r: "na-lon-tha-htae-hma a-myae-tan ei-mat shi thi, a-myae-tan min shi thi.", e: "zhōng-yǒu-mèng ဆိုသည်မှာ 'အမြဲတမ်း အိပ်မက်ရှိခြင်း'; zhōng-yǒu-nǐ ဆိုသည်မှာ 'အမြဲတမ်း မင်းရှိခြင်း'; zài-xīn-zhōng ဆိုသည်မှာ 'နှလုံးသားထဲမှာ'။" },
+      ko: { s: "마음속에는 언제나 꿈이 있고, 언제나 당신이 있어요.", r: "maeumsogeneun eonjena kkumi itgo, eonjena dangsini isseoyo.", e: "zhōng-yǒu-mèng는 '언제나 꿈이 있다', zhōng-yǒu-nǐ는 '언제나 당신이 있다', zài-xīn-zhōng은 '마음속에'라는 뜻이에요." },
+      ja: { s: "心の中にはいつも夢があり、いつもあなたがいる。", r: "kokoro no naka ni wa itsumo yume ga ari, itsumo anata ga iru.", e: "zhōng-yǒu-mèngは「いつも夢がある」、zhōng-yǒu-nǐは「いつもあなたがいる」、zài-xīn-zhōngは「心の中に」という意味です。" },
+      si: { s: "සිතේ සැමවිටම සිහිනයක් ඇත, සැමවිටම ඔබ ඇත.", r: "sitē sæmaviṭama sihinayak æta, sæmaviṭama oba æta.", e: "zhōng-yǒu-mèng යනු 'සැමවිටම සිහිනයක් තිබීම' යන්නයි; zhōng-yǒu-nǐ යනු 'සැමවිටම ඔබ සිටීම' යන්නයි; zài-xīn-zhōng යනු 'සිතේ' යන්නයි." },
+      fa: { s: "در قلبم همیشه رویایی هست، همیشه تو هستی.", r: "dar qalbam hamishe royāyi hast, hamishe to hasti.", e: "zhōng-yǒu-mèng یعنی «همیشه رویایی هست»؛ zhōng-yǒu-nǐ یعنی «همیشه تو هستی»؛ zài-xīn-zhōng یعنی «در قلب»." }
+    },
+    {
+      hi: { s: "दोस्त, हम ज़िंदगी भर साथ चलते हैं, वे दिन फिर कभी नहीं आएँगे।", r: "dost, ham zindagi bhar saath chalte hain, ve din phir kabhi nahi aayenge.", e: "péng-yǒu का मतलब 'दोस्त'；yì-shēng का मतलब 'पूरी ज़िंदगी'；nà-xiē rì-zi का मतलब 'वे दिन'；bù-zài-yǒu का मतलब 'फिर नहीं होंगे'।" },
+      ta: { s: "நண்பனே, வாழ்நாள் முழுவதும் ஒன்றாக நடப்போம்; அந்த நாட்கள் இனி வராது.", r: "nanbanae, vaazhnaal muzhuvadhum ondraaga nadappom; andha naatkal ini varaadhu.", e: "péng-yǒu என்றால் 'நண்பன்'；yì-shēng என்றால் 'வாழ்நாள் முழுவதும்'；nà-xiē rì-zi என்றால் 'அந்த நாட்கள்'；bù-zài-yǒu என்றால் 'இனி இருக்காது'." },
+      th: { s: "เพื่อนเอ๋ย เราจะเดินไปด้วยกันตลอดชีวิต วันเวลาเหล่านั้นจะไม่หวนกลับมาอีก", r: "phuean oei, rao ja doen pai duai kan talot chiwit, wan wela lao nan ja mai huan klap ma ik", e: "péng-yǒu แปลว่า 'เพื่อน'；yì-shēng แปลว่า 'ตลอดชีวิต'；nà-xiē rì-zi แปลว่า 'วันเวลาเหล่านั้น'；bù-zài-yǒu แปลว่า 'จะไม่มีอีก'" },
+      km: { s: "មិត្តអើយ យើងដើរជាមួយគ្នាអស់មួយជីវិត ថ្ងៃទាំងនោះនឹងលែងមានទៀតហើយ", r: "mit aoy, yeung dao chea muoy knea os muoy chivit, thngai teang nos nung leng mean tiet haoy", e: "péng-yǒu មានន័យថា 'មិត្ត'；yì-shēng មានន័យថា 'អស់មួយជីវិត'；nà-xiē rì-zi មានន័យថា 'ថ្ងៃទាំងនោះ'；bù-zài-yǒu មានន័យថា 'នឹងលែងមានទៀត'" },
+      vi: { s: "Bạn ơi, chúng ta cùng đi suốt cả đời, những ngày tháng ấy sẽ không còn nữa.", r: "", e: "péng-yǒu nghĩa là 'bạn'；yì-shēng nghĩa là 'cả đời'；nà-xiē rì-zi nghĩa là 'những ngày tháng ấy'；bù-zài-yǒu nghĩa là 'sẽ không còn nữa'." },
+      id: { s: "Teman, kita berjalan bersama seumur hidup, hari-hari itu tak akan kembali lagi.", r: "", e: "péng-yǒu artinya 'teman'；yì-shēng artinya 'seumur hidup'；nà-xiē rì-zi artinya 'hari-hari itu'；bù-zài-yǒu artinya 'tak akan ada lagi'." },
+      ne: { s: "साथी, हामी जीवनभर सँगै हिँड्छौं, ती दिनहरू अब फेरि आउने छैनन्।", r: "saathi, haami jeevanbhar sangai hindchhaun, tee dinharu aba pheri aaune chhainan.", e: "péng-yǒu को अर्थ 'साथी'；yì-shēng को अर्थ 'जीवनभर'；nà-xiē rì-zi को अर्थ 'ती दिनहरू'；bù-zài-yǒu को अर्थ 'अब हुनेछैन'." },
+      bn: { s: "বন্ধু, আমরা সারাজীবন একসঙ্গে চলি, সেই দিনগুলো আর ফিরে আসবে না।", r: "bondhu, amra sarajibon eksonge choli, sei dingulo ar phire asbe na.", e: "péng-yǒu মানে 'বন্ধু'；yì-shēng মানে 'সারাজীবন'；nà-xiē rì-zi মানে 'সেই দিনগুলো'；bù-zài-yǒu মানে 'আর হবে না'." },
+      es: { s: "Amigo, caminamos juntos toda la vida; aquellos días ya no volverán.", r: "", e: "péng-yǒu significa 'amigo'；yì-shēng significa 'toda la vida'；nà-xiē rì-zi significa 'aquellos días'；bù-zài-yǒu significa 'ya no existirán'." },
+      en: { s: "Friend, we walk together for a lifetime; those days will never come again.", r: "", e: "péng-yǒu means 'friend'；yì-shēng means 'a lifetime'；nà-xiē rì-zi means 'those days'；bù-zài-yǒu means 'will no longer exist'." },
+      de: { s: "Freund, wir gehen ein Leben lang gemeinsam; jene Tage werden nie wiederkommen.", r: "", e: "péng-yǒu bedeutet 'Freund'；yì-shēng bedeutet 'ein Leben lang'；nà-xiē rì-zi bedeutet 'jene Tage'；bù-zài-yǒu bedeutet 'wird es nicht mehr geben'." },
+      my: { s: "သူငယ်ချင်း၊ ငါတို့ တစ်သက်လုံး အတူလျှောက်ကြမယ်၊ အဲဒီနေ့ရက်တွေ နောက်ထပ် မရှိတော့ဘူး။", r: "thu-nge-chin, nga-to ta-thet-lone a-tu shauk kya mal, ae-di nay-yet-tway naut-htat ma-shi tot bu.", e: "péng-yǒu ဆိုတာ 'သူငယ်ချင်း'；yì-shēng ဆိုတာ 'တစ်သက်လုံး'；nà-xiē rì-zi ဆိုတာ 'အဲဒီနေ့ရက်တွေ'；bù-zài-yǒu ဆိုတာ 'နောက်ထပ် မရှိတော့ဘူး'." },
+      ko: { s: "친구야, 평생 함께 걷자, 그날들은 다시 오지 않아.", r: "chinguya, pyeongsaeng hamkke geotja, geunaldeureun dasi oji ana.", e: "péng-yǒu는 '친구'；yì-shēng은 '평생'；nà-xiē rì-zi는 '그날들'；bù-zài-yǒu는 '다시는 없다'는 뜻이다." },
+      ja: { s: "友よ、一生一緒に歩こう、あの日々はもう戻らない。", r: "tomo yo, isshō issho ni arukō, ano hibi wa mō modoranai.", e: "péng-yǒuは「友」；yì-shēngは「一生」；nà-xiē rì-ziは「あの日々」；bù-zài-yǒuは「もうない」という意味です。" },
+      si: { s: "මිතුරා, අපි ජීවිත කාලය පුරාම එකට ඇවිදිමු, ඒ දවස් නැවත එන්නේ නැත.", r: "mithura, api jeevitha kalaya purama ekata avidimu, e dawas navatha enne natha.", e: "péng-yǒu කියන්නේ 'මිතුරා'；yì-shēng කියන්නේ 'ජීවිත කාලය පුරාම'；nà-xiē rì-zi කියන්නේ 'ඒ දවස්'；bù-zài-yǒu කියන්නේ 'නැවත නැත' යන්නයි." },
+      fa: { s: "دوست من، تمام عمر با هم قدم می‌زنیم؛ آن روزها دیگر بازنخواهند گشت.", r: "dust-e man, tamam-e omr ba ham qadam mizanim; an ruzha digar baz nakhahand gasht.", e: "péng-yǒu یعنی «دوست»؛ yì-shēng یعنی «تمام عمر»؛ nà-xiē rì-zi یعنی «آن روزها»؛ bù-zài-yǒu یعنی «دیگر نخواهد بود»." }
+    },
+    {
+      hi: { s: "एक बात, एक ज़िंदगी, जीवन भर की दोस्ती, एक प्याला शराब।", r: "ek baat, ek zindagi, jeevan bhar ki dosti, ek pyaala sharaab.", e: "yí-jù-huà का मतलब 'एक बात'；yí-bèi-zi का मतलब 'एक पूरी ज़िंदगी'；yì-shēng-qíng का मतलब 'जीवन भर की दोस्ती'；yì-bēi-jiǔ का मतलब 'एक प्याला शराब'।" },
+      ta: { s: "ஒரு வார்த்தை, ஒரு வாழ்நாள், வாழ்நாள் நட்பு, ஒரு கோப்பை மது.", r: "oru vaarthai, oru vaazhnaal, vaazhnaal natpu, oru koppai madhu.", e: "yí-jù-huà என்றால் 'ஒரு வார்த்தை'；yí-bèi-zi என்றால் 'ஒரு வாழ்நாள்'；yì-shēng-qíng என்றால் 'வாழ்நாள் நட்பு'；yì-bēi-jiǔ என்றால் 'ஒரு கோப்பை மது'." },
+      th: { s: "คำพูดหนึ่งคำ ชั่วชีวิตหนึ่ง มิตรภาพตลอดชีวิต เหล้าหนึ่งแก้ว", r: "kham phut nueng kham, chua chiwit nueng, mittraphap talot chiwit, lao nueng kaeo", e: "yí-jù-huà แปลว่า 'คำพูดหนึ่งคำ'；yí-bèi-zi แปลว่า 'ชั่วชีวิตหนึ่ง'；yì-shēng-qíng แปลว่า 'มิตรภาพตลอดชีวิต'；yì-bēi-jiǔ แปลว่า 'เหล้าหนึ่งแก้ว'" },
+      km: { s: "ពាក្យមួយម៉ាត់ មួយជីវិត មិត្តភាពអស់មួយជីវិត ស្រាមួយកែវ", r: "peak muoy moat, muoy chivit, mittepheap os muoy chivit, sra muoy kaev", e: "yí-jù-huà មានន័យថា 'ពាក្យមួយម៉ាត់'；yí-bèi-zi មានន័យថា 'មួយជីវិត'；yì-shēng-qíng មានន័យថា 'មិត្តភាពអស់មួយជីវិត'；yì-bēi-jiǔ មានន័យថា 'ស្រាមួយកែវ'" },
+      vi: { s: "Một lời nói, một đời người, tình bạn suốt đời, một ly rượu.", r: "", e: "yí-jù-huà nghĩa là 'một lời nói'；yí-bèi-zi nghĩa là 'một đời người'；yì-shēng-qíng nghĩa là 'tình bạn suốt đời'；yì-bēi-jiǔ nghĩa là 'một ly rượu'." },
+      id: { s: "Sepatah kata, seumur hidup, persahabatan seumur hidup, segelas anggur.", r: "", e: "yí-jù-huà artinya 'sepatah kata'；yí-bèi-zi artinya 'seumur hidup'；yì-shēng-qíng artinya 'persahabatan seumur hidup'；yì-bēi-jiǔ artinya 'segelas anggur'." },
+      ne: { s: "एउटा कुरा, एउटा जीवन, जीवनभरको मित्रता, एक गिलास रक्सी।", r: "eutaa kuraa, eutaa jeevan, jeevanbharko mitrataa, ek gilaas raksi.", e: "yí-jù-huà को अर्थ 'एउटा कुरा'；yí-bèi-zi को अर्थ 'एउटा जीवन'；yì-shēng-qíng को अर्थ 'जीवनभरको मित्रता'；yì-bēi-jiǔ को अर्थ 'एक गिलास रक्सी'." },
+      bn: { s: "একটি কথা, একটি জীবন, সারাজীবনের বন্ধুত্ব, এক গ্লাস মদ।", r: "ekti kotha, ekti jibon, sarajiboner bondhutto, ek glass mod.", e: "yí-jù-huà মানে 'একটি কথা'；yí-bèi-zi মানে 'একটি জীবন'；yì-shēng-qíng মানে 'সারাজীবনের বন্ধুত্ব'；yì-bēi-jiǔ মানে 'এক গ্লাস মদ'." },
+      es: { s: "Una palabra, toda una vida, una amistad de por vida, una copa de vino.", r: "", e: "yí-jù-huà significa 'una palabra'；yí-bèi-zi significa 'toda una vida'；yì-shēng-qíng significa 'amistad de por vida'；yì-bēi-jiǔ significa 'una copa de vino'." },
+      en: { s: "One word, one lifetime, a lifelong friendship, a glass of wine.", r: "", e: "yí-jù-huà means 'one word / one sentence'；yí-bèi-zi means 'one lifetime'；yì-shēng-qíng means 'lifelong friendship'；yì-bēi-jiǔ means 'a glass of wine'." },
+      de: { s: "Ein Wort, ein Leben, eine Freundschaft fürs Leben, ein Glas Wein.", r: "", e: "yí-jù-huà bedeutet 'ein Wort / ein Satz'；yí-bèi-zi bedeutet 'ein Leben'；yì-shēng-qíng bedeutet 'Freundschaft fürs Leben'；yì-bēi-jiǔ bedeutet 'ein Glas Wein'." },
+      my: { s: "စကားတစ်ခွန်း၊ တစ်သက်တာ၊ တစ်သက်လုံး သူငယ်ချင်းသံယောဇဉ်၊ အရက်တစ်ခွက်။", r: "sa-kar ta-khun, ta-thet-ta, ta-thet-lone thu-nge-chin than-yaw-zin, a-yet ta-khwet.", e: "yí-jù-huà ဆိုတာ 'စကားတစ်ခွန်း'；yí-bèi-zi ဆိုတာ 'တစ်သက်တာ'；yì-shēng-qíng ဆိုတာ 'တစ်သက်လုံး သူငယ်ချင်းသံယောဇဉ်'；yì-bēi-jiǔ ဆိုတာ 'အရက်တစ်ခွက်'." },
+      ko: { s: "한마디 말, 한평생, 평생의 우정, 술 한 잔.", r: "hanmadi mal, hanpyeongsaeng, pyeongsaeng-ui ujeong, sul han jan.", e: "yí-jù-huà는 '한마디 말'；yí-bèi-zi는 '한평생'；yì-shēng-qíng은 '평생의 우정'；yì-bēi-jiǔ는 '술 한 잔'이라는 뜻이다." },
+      ja: { s: "一言、一生、一生の友情、酒一杯。", r: "hitokoto, isshō, isshō no yūjō, sake ippai.", e: "yí-jù-huàは「一言」；yí-bèi-ziは「一生」；yì-shēng-qíngは「一生の友情」；yì-bēi-jiǔは「酒一杯」という意味です。" },
+      si: { s: "එක වචනයක්, එක ජීවිතයක්, ජීවිත කාලයේ මිත්‍රත්වය, වයින් වීදුරුවක්.", r: "eka wachanayak, eka jeevithayak, jeevitha kalaye mithrathwaya, wine veeduruwak.", e: "yí-jù-huà කියන්නේ 'එක වචනයක්'；yí-bèi-zi කියන්නේ 'එක ජීවිතයක්'；yì-shēng-qíng කියන්නේ 'ජීවිත කාලයේ මිත්‍රත්වය'；yì-bēi-jiǔ කියන්නේ 'වයින් වීදුරුවක්' යන්නයි." },
+      fa: { s: "یک سخن، یک عمر، دوستیِ تمام عمر، یک جام شراب.", r: "yek sokhan, yek omr, dusti-ye tamam-e omr, yek jam-e sharab.", e: "yí-jù-huà یعنی «یک سخن»؛ yí-bèi-zi یعنی «یک عمر»؛ yì-shēng-qíng یعنی «دوستیِ تمام عمر»؛ yì-bēi-jiǔ یعنی «یک جام شراب»." }
+    },
+    {
+      hi: { s: "दोस्त कभी अकेला नहीं रहा, एक बार 'दोस्त' कहो तो तुम समझ जाओगे", r: "dost kabhi akela nahi raha, ek baar 'dost' kaho to tum samajh jaoge", e: "gū-dān का मतलब 'अकेलापन' है; yī shēng का मतलब 'एक बार पुकारना' है।" },
+      ta: { s: "நண்பன் ஒருபோதும் தனிமையாக இருந்ததில்லை, 'நண்பா' என்ற ஒரு அழைப்பில் நீ புரிந்துகொள்வாய்", r: "nanban orupodhum thanimaiyaga irundhadhillai, 'nanbaa' endra oru azhaippil nee purindhukolvaai", e: "gū-dān என்றால் 'தனிமை'; yī shēng என்றால் 'ஒரு அழைப்பு'." },
+      th: { s: "เพื่อนไม่เคยเดียวดาย แค่เรียก 'เพื่อน' ครั้งเดียว เธอก็จะเข้าใจ", r: "phuean mai khoei diao-dai, khae riak 'phuean' khrang diao, thoe ko cha khaochai", e: "gū-dān แปลว่า 'ความเดียวดาย'; yī shēng แปลว่า 'เรียกหนึ่งครั้ง'" },
+      km: { s: "មិត្តមិនដែលឯកោទេ គ្រាន់តែហៅថា 'មិត្ត' ម្ដង អ្នកនឹងយល់", r: "mit min dael aekao te, kroan tae hao tha 'mit' mdong, anak nung yol", e: "gū-dān មានន័យថា 'ឯកោ'; yī shēng មានន័យថា 'ហៅម្ដង'" },
+      vi: { s: "Bạn bè chưa bao giờ cô đơn, chỉ một tiếng gọi 'bạn ơi' là bạn sẽ hiểu", r: "", e: "gū-dān nghĩa là 'cô đơn'; yī shēng nghĩa là 'một tiếng gọi'" },
+      id: { s: "Sahabat tak pernah kesepian, sekali memanggil 'sahabat' kau akan mengerti", r: "", e: "gū-dān artinya 'kesepian'; yī shēng artinya 'satu panggilan'" },
+      ne: { s: "साथी कहिल्यै एक्लो भएको छैन, एकपटक 'साथी' भन्दा तिमीले बुझ्नेछौ", r: "sathi kahilyai eklo bhaeko chhaina, ekpatak 'sathi' bhanda timile bujhanechhau", e: "gū-dān भनेको 'एक्लोपन' हो; yī shēng भनेको 'एक पटक बोलाउनु' हो।" },
+      bn: { s: "বন্ধু কখনো একা থাকেনি, একবার 'বন্ধু' বলে ডাকলেই তুমি বুঝবে", r: "bondhu kokhono eka thakeni, ekbar 'bondhu' bole daklei tumi bujhbe", e: "gū-dān মানে 'একাকীত্ব'; yī shēng মানে 'একবার ডাকা'।" },
+      es: { s: "Un amigo nunca estuvo solo; basta decir 'amigo' una vez para que entiendas", r: "", e: "gū-dān significa 'soledad'; yī shēng significa 'una llamada'" },
+      en: { s: "A friend has never been lonely; one call of 'friend' and you will understand", r: "", e: "gū-dān means 'loneliness'; yī shēng means 'one call'" },
+      de: { s: "Ein Freund war nie einsam; ein einziges „Freund“ und du wirst verstehen", r: "", e: "gū-dān bedeutet 'Einsamkeit'; yī shēng bedeutet 'ein Ruf'" },
+      my: { s: "သူငယ်ချင်းဟာ ဘယ်တော့မှ အထီးမကျန်ခဲ့ဘူး၊ 'သူငယ်ချင်း' လို့ တစ်ခါခေါ်လိုက်ရင် မင်းနားလည်လိမ့်မယ်", r: "thungai-chin ha bal-taw-hma a-hti ma-kyan khae buu, 'thungai-chin' lo ta-kha khaw lite yin min nar-lai laint-mal", e: "gū-dān ဆိုတာ 'အထီးကျန်မှု'; yī shēng ဆိုတာ 'တစ်ခါခေါ်ခြင်း'" },
+      ko: { s: "친구는 결코 외롭지 않았어, '친구야' 한마디면 너는 이해할 거야", r: "chinguneun gyeolko oeropji anasseo, 'chinguya' hanmadimyeon neoneun ihaehal geoya", e: "gū-dān은 '외로움'이라는 뜻; yī shēng은 '한마디 부름'이라는 뜻" },
+      ja: { s: "友は決して孤独ではなかった、「友よ」と一言呼べば、君は分かるだろう", r: "tomo wa kesshite kodoku de wa nakatta, 'tomo yo' to hitokoto yobeba, kimi wa wakaru darou", e: "gū-dān は「孤独」の意味; yī shēng は「一声呼ぶこと」の意味" },
+      si: { s: "මිතුරා කිසිදා තනි වුණේ නැහැ, 'මිතුරා' කියා එක වරක් කීවොත් ඔබ තේරුම් ගනීවි", r: "mithura kisida thani wune naha, 'mithura' kiya eka warak kiwoth oba therum ganeewi", e: "gū-dān කියන්නේ 'තනිකම'; yī shēng කියන්නේ 'එක වරක් ඇමතීම'" },
+      fa: { s: "دوست هرگز تنها نبوده است، یک بار «دوست» بگو تا بفهمی", r: "dust hargez tanha nabude ast, yek bar 'dust' begu ta befahmi", e: "gū-dān یعنی «تنهایی»؛ yī shēng یعنی «یک بار صدا زدن»" }
+    },
+    {
+      hi: { s: "अभी भी ज़ख्म हैं, अभी भी दर्द है, अभी भी चलना है, और मैं भी हूँ", r: "abhi bhi zakhm hain, abhi bhi dard hai, abhi bhi chalna hai, aur main bhi hoon", e: "hái-yǒu का मतलब 'अभी भी है'; shāng का मतलब 'ज़ख्म', tòng का मतलब 'दर्द' है।" },
+      ta: { s: "இன்னும் காயம் உண்டு, இன்னும் வலி உண்டு, இன்னும் நடக்க வேண்டும், நானும் உண்டு", r: "innum kaayam undu, innum vali undu, innum nadakka vendum, naanum undu", e: "hái-yǒu என்றால் 'இன்னும் உண்டு'; shāng என்றால் 'காயம்', tòng என்றால் 'வலி'." },
+      th: { s: "ยังมีบาดแผล ยังมีความเจ็บ ยังต้องเดินต่อไป และยังมีฉันอยู่", r: "yang mi bat-phlae, yang mi khwam-chep, yang tong doen to-pai, lae yang mi chan yu", e: "hái-yǒu แปลว่า 'ยังมีอยู่'; shāng แปลว่า 'บาดแผล', tòng แปลว่า 'ความเจ็บ'" },
+      km: { s: "នៅមានរបួស នៅមានការឈឺចាប់ នៅត្រូវដើរទៅមុខ ហើយនៅមានខ្ញុំ", r: "nov mean robuos, nov mean kar chheu-chap, nov trov daer tov muk, haey nov mean khnhom", e: "hái-yǒu មានន័យថា 'នៅមាន'; shāng មានន័យថា 'របួស', tòng មានន័យថា 'ការឈឺចាប់'" },
+      vi: { s: "Vẫn còn vết thương, vẫn còn đau, vẫn phải bước tiếp, và vẫn còn có tôi", r: "", e: "hái-yǒu nghĩa là 'vẫn còn'; shāng nghĩa là 'vết thương', tòng nghĩa là 'đau'" },
+      id: { s: "Masih ada luka, masih ada sakit, masih harus berjalan, dan masih ada aku", r: "", e: "hái-yǒu artinya 'masih ada'; shāng artinya 'luka', tòng artinya 'sakit'" },
+      ne: { s: "अझै घाउ छ, अझै पीडा छ, अझै हिँड्नु छ, र म पनि छु", r: "ajhai ghau chha, ajhai pida chha, ajhai hindnu chha, ra ma pani chhu", e: "hái-yǒu भनेको 'अझै छ' हो; shāng भनेको 'घाउ', tòng भनेको 'पीडा' हो।" },
+      bn: { s: "এখনো ক্ষত আছে, এখনো ব্যথা আছে, এখনো হাঁটতে হবে, আর আমিও আছি", r: "ekhono khoto achhe, ekhono byatha achhe, ekhono hantte hobe, ar amio achhi", e: "hái-yǒu মানে 'এখনো আছে'; shāng মানে 'ক্ষত', tòng মানে 'ব্যথা'।" },
+      es: { s: "Aún hay heridas, aún hay dolor, aún hay que seguir caminando, y aún estoy yo", r: "", e: "hái-yǒu significa 'aún hay'; shāng significa 'herida', tòng significa 'dolor'" },
+      en: { s: "There are still wounds, still pain, still a road to walk, and still me", r: "", e: "hái-yǒu means 'still there is'; shāng means 'wound', tòng means 'pain'" },
+      de: { s: "Noch gibt es Wunden, noch gibt es Schmerz, noch muss man weitergehen, und noch bin ich da", r: "", e: "hái-yǒu bedeutet 'es gibt noch'; shāng bedeutet 'Wunde', tòng bedeutet 'Schmerz'" },
+      my: { s: "ဒဏ်ရာလည်း ရှိသေးတယ်၊ နာကျင်မှုလည်း ရှိသေးတယ်၊ ဆက်လျှောက်ရဦးမယ်၊ ငါလည်း ရှိသေးတယ်", r: "dan-ya le shi-thay-tal, nar-kyin-hmu le shi-thay-tal, set-shauk ya oo-mal, nga le shi-thay-tal", e: "hái-yǒu ဆိုတာ 'ရှိသေးတယ်'; shāng ဆိုတာ 'ဒဏ်ရာ', tòng ဆိုတာ 'နာကျင်မှု'" },
+      ko: { s: "아직 상처가 있고, 아직 아픔이 있고, 아직 걸어가야 하고, 아직 내가 있어", r: "ajik sangcheoga itgo, ajik apeumi itgo, ajik georeogaya hago, ajik naega isseo", e: "hái-yǒu은 '아직 있다'는 뜻; shāng은 '상처', tòng은 '아픔'이라는 뜻" },
+      ja: { s: "まだ傷があり、まだ痛みがあり、まだ歩かなければならず、まだ私がいる", r: "mada kizu ga ari, mada itami ga ari, mada arukanakereba narazu, mada watashi ga iru", e: "hái-yǒu は「まだある」の意味; shāng は「傷」、tòng は「痛み」の意味" },
+      si: { s: "තවම තුවාල තිබෙනවා, තවම වේදනාව තිබෙනවා, තවම යා යුතුයි, තවම මමත් සිටිනවා", r: "thavama thuwala thibenawa, thavama wedanawa thibenawa, thavama ya yuthuyi, thavama mamath sitinawa", e: "hái-yǒu කියන්නේ 'තවම තිබෙනවා'; shāng කියන්නේ 'තුවාලය', tòng කියන්නේ 'වේදනාව'" },
+      fa: { s: "هنوز زخم هست، هنوز درد هست، هنوز باید راه رفت، و هنوز من هستم", r: "hanuz zakhm hast, hanuz dard hast, hanuz bayad rah raft, va hanuz man hastam", e: "hái-yǒu یعنی «هنوز هست»؛ shāng یعنی «زخم»، tòng یعنی «درد»" }
     }
   ]
 };
