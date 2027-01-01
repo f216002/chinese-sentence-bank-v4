@@ -2642,8 +2642,8 @@ const V4_SONGS = [
   {
     id: 'pengyou',
     title: '朋友',
-    videoType: 'youtube',
-    youtubeId: '5Vxf_aR3Mz0',
+    videoType: 'storage',
+    videoPath: 'songs/朋友.mp4',
     lines: [
       { zh: '這些年 一個人 風也過 雨也走', py: 'zhè xiē nián yí ge rén fēng yě guò yǔ yě zǒu' },
       { zh: '有過淚 有過錯 還記得堅持什麼', py: 'yǒu guò lèi yǒu guò cuò hái jì de jiān chí shén me' },
