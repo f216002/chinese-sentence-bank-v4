@@ -2708,8 +2708,8 @@ const V4_SONGS = [
   {
     id: 'xiaolaoshu',
     title: '小老鼠',
-    videoType: 'youtube',
-    youtubeId: '7gQIYMhmCXY',
+    videoType: 'storage',
+    videoPath: 'songs/小老鼠上燈台.mp4',
     lines: [
       { zh: '小老鼠，上燈台', py: 'xiǎo lǎo shǔ, shàng dēng tái' },
       { zh: '偷油吃，下不來', py: 'tōu yóu chī, xià bù lái' },
