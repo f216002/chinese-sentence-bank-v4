@@ -4137,7 +4137,7 @@ async function renderEbookPage() {
     try {
       const basePath = ebookState.isTw1 ? 'v4-book-tw1/pages/' : (ebookState.isTw2 ? 'v4-book-tw2/pages/' : (ebookState.isTw3 ? 'v4-book-tw3/pages/' : (ebookState.isTw4 ? 'v4-book-tw4/pages/' : (ebookState.isTw5 ? 'v4-book-tw5/pages/' : (ebookState.isTw6 ? 'v4-book-tw6/pages/' : (ebookState.isB7 ? 'v4-book7/pages/' : 'v4-hsk/pages/'))))));
       const url = await getBankFileUrl(basePath + page.regions);
-      const r = await fetch(url);
+      const r = await fetch(url, {cache: 'no-cache'}); /* regions 更新後強制重抓，避開瀏覽器快取舊框（2027-01-02） */
       if (r.ok) {
         const regionData = await r.json();
         /* 找到對應頁面的區域：用 pdf 精確匹配（2026-10-10 修復：之前會把整課所有頁的框全疊上來） */
