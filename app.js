@@ -4240,7 +4240,7 @@ async function renderEbookPage() {
           <select id="ebookPageSelect" class="ebook-page-select" title="選擇頁面">
             ${pageOptions}
           </select>
-          <span class="ebook-page-num">${ebookState.pageIndex + 1} / ${ebookState.pages.length}</span>
+          <span class="ebook-page-num">${ebookState.pageIndex + 1} / ${ebookState.pages.length}</span><span class="section-note">v20270102-05 框:${regions.length}</span>
         </div>
       </div>
       <div style="display:flex;justify-content:center;gap:12px;margin-top:12px;align-items:center;flex-wrap:wrap;">
