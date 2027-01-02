@@ -4159,7 +4159,6 @@ async function renderEbookPage() {
     } catch (e) { /* 沒有區域就純瀏覽 */ }
     } /* end else */
   }
-  console.log('[ebook] app 20270102-04 page', page.pdf, 'regions', regions.length, regions.map(r=>r.zh));
   let regionsHtml = '';
   regions.forEach((reg, i) => {
     regionsHtml += `<div class="ebook-region" data-idx="${i}" style="left:${reg.x}%;top:${reg.y}%;width:${reg.w}%;height:${reg.h}%;" title="${escapeHtml(reg.zh)}"></div>`;
@@ -4240,7 +4239,7 @@ async function renderEbookPage() {
           <select id="ebookPageSelect" class="ebook-page-select" title="選擇頁面">
             ${pageOptions}
           </select>
-          <span class="ebook-page-num">${ebookState.pageIndex + 1} / ${ebookState.pages.length}</span><span class="section-note">v20270102-05 框:${regions.length}</span>
+          <span class="ebook-page-num">${ebookState.pageIndex + 1} / ${ebookState.pages.length}</span>
         </div>
       </div>
       <div style="display:flex;justify-content:center;gap:12px;margin-top:12px;align-items:center;flex-wrap:wrap;">
