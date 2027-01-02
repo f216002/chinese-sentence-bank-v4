@@ -4057,8 +4057,8 @@ async function openTest3Ebook(n) {
 let test2BookCache = null;
 async function loadTest2Book() {
   if (test2BookCache) return test2BookCache;
-  const url = 'https://storage.googleapis.com/my-chinese-sentence-bank-v3.firebasestorage.app/v4-book-test2/pages/test2-book.json';
-  const r = await fetch(url);
+  const url = 'https://storage.googleapis.com/my-chinese-sentence-bank-v3.firebasestorage.app/v4-book-test2/pages/test2-book.json?v=' + Date.now();
+  const r = await fetch(url, {cache: 'reload'}); /* regions 內嵌於此檔，強制重抓避快取（2027-01-02） */
   if (!r.ok) throw new Error('Test2 book ' + r.status);
   test2BookCache = await r.json();
   return test2BookCache;
