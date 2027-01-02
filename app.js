@@ -4351,6 +4351,9 @@ async function openSentenceModal(sentenceId, fallbackZh) {
   } else {
     sentence = hskSentences() ? hskSentences().find(s => s.recordId === sentenceId) : null;
   }
+  /* 補卡（個人卡）不在 Test2/HSK 句庫：退回主句庫以 ID／中文匹配（2027-01-02） */
+  if (!sentence && sentenceId) sentence = state.sentences.find(s => s.recordId === sentenceId);
+  if (!sentence && fallbackZh) sentence = state.sentences.find(s => s.chineseSentence === fallbackZh);
   if (!sentence) return;
   let modal = $('sentenceModal');
   if (!modal) {
